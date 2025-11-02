@@ -47,13 +47,6 @@
 
 # State\<T extends object>
 
-## Constructor
-
-| Parameter |  |  |  |
-| --- | --- | --- | --- |
-| state | `T` | `require` |  |
-| callback | `() => void` | `require` |  |
-
 ## Instance methods
 
 | Method |  |  |  |  |
