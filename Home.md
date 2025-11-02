@@ -90,6 +90,8 @@ simpleCustomElementPlugin.UtilAction;
 
 ## [Types](https://github.com/nuka9510/simple-custom-element/wiki/Types)
 
+- `@nuka9510/simple-custom-element`에서 사용되는 `type`들의 정의
+
 ---
 
 ## [Interfaces](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces)
