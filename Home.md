@@ -106,6 +106,22 @@ simpleCustomElementPlugin.UtilAction;
 
 ## [Classes](https://github.com/nuka9510/simple-custom-element/wiki/Classes)
 
+> ### [Component](https://github.com/nuka9510/simple-custom-element/wiki/Classes#component)
+>> #### [Instance properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-properties)
+>> #### [Instance methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-methods)
+>> #### [Static properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-properties)
+> ### [State<T extends object>](https://github.com/nuka9510/simple-custom-element/wiki/Classes#statet-extends-object)
+>> #### [Instance methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-methods-1)
+> ### [Interceptor](https://github.com/nuka9510/simple-custom-element/wiki/Classes#interceptor)
+>> #### [Static properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-properties-1)
+>> #### [Static methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-methods)
+> ### [Plugin](https://github.com/nuka9510/simple-custom-element/wiki/Classes#plugin)
+>> #### [Static properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-properties-2)
+>> #### [Static methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-methods-1)
+> ### [Register](https://github.com/nuka9510/simple-custom-element/wiki/Classes#register)
+>> #### [Instance properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-properties-1)
+>> #### [Instance methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-methods-2)
+
 ---
 
 ## [Plugins](https://github.com/nuka9510/simple-custom-element/wiki/Plugins)
