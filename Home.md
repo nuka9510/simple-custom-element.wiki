@@ -126,6 +126,17 @@ simpleCustomElementPlugin.UtilAction;
 
 ## [Plugins](https://github.com/nuka9510/simple-custom-element/wiki/Plugins)
 
+> ### [Interfaces](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#interfaces)
+>> #### [plugin](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#plugin)
+> ### [Classes](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#classes)
+>> #### [UtilAction](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#utilaction)
+>>> ##### [Static Methods](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#static-methods)
+> ### [Actions](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#actions)
+>> #### [sub-select](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#sub-select)
+>> #### [check-all](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#check-all)
+>> #### [number-only](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#number-only)
+>> #### [check](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#check)
+
 ---
 
 ## Example
