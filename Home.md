@@ -97,8 +97,8 @@ simpleCustomElementPlugin.UtilAction;
 ## [Interfaces](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces)
 * **[actionItem](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#actionitem)**
 * **[action](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#action)**
-* **[plugin](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#plugin)**
 * **[interceptor](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#interceptor)**
+* **[plugin](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#plugin)**
 * **[element](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#element)**
 
 ---
