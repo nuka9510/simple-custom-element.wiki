@@ -16,7 +16,7 @@
 | Method |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | init |  | `Promise<void>` |  | * `Component`가 할당 될 때 실행한다. |
-| updateEvent |  | `void` |  | * `Component`객체의 `action`에 정의한 이벤트들의 `eventListener`를 갱신한다. <br><br> * `removeEventListener` -> `addEventListener` <br><br> * `eventListener`를 갱신 후 실행할 `callback` 정의. |
+| updateEvent |  | `void` |  | * `Component`객체의 `action`에 정의한 이벤트들의 `EventListener`를 갱신한다. <br><br> * `removeEventListener` -> `addEventListener` <br><br> * `EventListener`를 갱신 후 실행할 `callback` 정의. |
 | addEvent |  | `void` |  | * `Component`객체의 `action`에 정의한 이벤트를 `addEventListener`에 적용할 시 실행할 `callback`. |
 | removeEvent |  | `void` |  | * `Component`객체의 `action`에 정의한 이벤트를 `removeEventListener`에 적용할 시 실행할 `callback`. |
 | afterRender |  | `void` |  | * `rendering`이후 실행 할 `callback` |
@@ -65,13 +65,13 @@
 
 | Property |  |  |  |
 | --- | --- | --- | --- |
-| interceptor | `interceptor[]` | `readonly` | * `simple-custome-element`에 사용할 `interceptor` 배열 객체 |
+| interceptor | `interceptor[]` | `readonly` | * `Component`에 사용할 `interceptor` 배열 객체 |
 
 ## Static methods
 
 | Method |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| append |  | `void` |  | * `simple-custome-element`에 사용할 `interceptor`을 추가 한다. |
+| append |  | `void` |  | * `Component`에 사용할 `interceptor`을 추가 한다. |
 |  | interceptor | `interceptor` \| `interceptor[]` | `require` |  |
 
 ---
@@ -82,13 +82,13 @@
 
 | Property |  |  |  |
 | --- | --- | --- | --- |
-| plugin | `plugin[]` | `readonly` | * `simple-custome-element`에 사용할 `plugin` 배열 객체 |
+| plugin | `plugin[]` | `readonly` | * `Component`에 사용할 `plugin` 배열 객체 |
 
 ## Static methods
 
 | Method |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| append |  | `void` |  | * `simple-custome-element`에 사용할 `plugin`을 추가 한다. |
+| append |  | `void` |  | * `Component`에 사용할 `plugin`을 추가 한다. |
 |  | plugin | `plugin` \| `plugin[]` | `require` |  |
 
 ---
