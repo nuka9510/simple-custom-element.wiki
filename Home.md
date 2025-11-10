@@ -109,7 +109,7 @@ simpleCustomElementPlugin.UtilAction;
   * [Instance properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-properties)
   * [Instance methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-methods)
   * [Static properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-properties)
-* **[State<T extends object>](https://github.com/nuka9510/simple-custom-element/wiki/Classes#statet-extends-object)**
+* **[State\<T extends object>](https://github.com/nuka9510/simple-custom-element/wiki/Classes#statet-extends-object)**
   * [Instance methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-methods-1)
 * **[Interceptor](https://github.com/nuka9510/simple-custom-element/wiki/Classes#interceptor)**
   * [Static properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-properties-1)
