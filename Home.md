@@ -1,6 +1,6 @@
 # @nuka9510/simple-custom-element - Wiki
 
-- simple custom element util for web front-end
+* simple custom element util for web front-end
 
 ---
 
@@ -62,21 +62,21 @@ npm i @nuka9510/simple-custom-element
 
 ## Usage
 
-- js
+* js
 
 ```js
 simpleCustomElement.Component;
 simpleCustomElementPlugin.UtilAction;
 ```
 
-- mjs
+* mjs
 
 ```js
 import { Component } from "@nuka9510/simple-custom-element";
 import { UtilAction } from "@nuka9510/simple-custom-element/plugin";
 ```
 
-- cjs
+* cjs
 
 ```js
 const simpleCustomElement = require('@nuka9510/simple-custom-element'),
@@ -90,52 +90,51 @@ simpleCustomElementPlugin.UtilAction;
 
 ## [Types](https://github.com/nuka9510/simple-custom-element/wiki/Types)
 
-- `@nuka9510/simple-custom-element`에서 사용되는 `type`들의 정의
+* `@nuka9510/simple-custom-element`에서 사용되는 `type`들의 정의
 
 ---
 
 ## [Interfaces](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces)
-
-> ### [actionItem](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#actionitem)
-> ### [action](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#action)
-> ### [plugin](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#plugin)
-> ### [interceptor](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#interceptor)
-> ### [element](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#element)
+* **[actionItem](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#actionitem)**
+* **[action](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#action)**
+* **[plugin](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#plugin)**
+* **[interceptor](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#interceptor)**
+* **[element](https://github.com/nuka9510/simple-custom-element/wiki/Interfaces#element)**
 
 ---
 
 ## [Classes](https://github.com/nuka9510/simple-custom-element/wiki/Classes)
 
-> ### [Component](https://github.com/nuka9510/simple-custom-element/wiki/Classes#component)
->> #### [Instance properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-properties)
->> #### [Instance methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-methods)
->> #### [Static properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-properties)
-> ### [State<T extends object>](https://github.com/nuka9510/simple-custom-element/wiki/Classes#statet-extends-object)
->> #### [Instance methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-methods-1)
-> ### [Interceptor](https://github.com/nuka9510/simple-custom-element/wiki/Classes#interceptor)
->> #### [Static properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-properties-1)
->> #### [Static methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-methods)
-> ### [Plugin](https://github.com/nuka9510/simple-custom-element/wiki/Classes#plugin)
->> #### [Static properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-properties-2)
->> #### [Static methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-methods-1)
-> ### [Register](https://github.com/nuka9510/simple-custom-element/wiki/Classes#register)
->> #### [Instance properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-properties-1)
->> #### [Instance methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-methods-2)
+* **[Component](https://github.com/nuka9510/simple-custom-element/wiki/Classes#component)**
+  * [Instance properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-properties)
+  * [Instance methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-methods)
+  * [Static properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-properties)
+* **[State<T extends object>](https://github.com/nuka9510/simple-custom-element/wiki/Classes#statet-extends-object)**
+  * [Instance methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-methods-1)
+* **[Interceptor](https://github.com/nuka9510/simple-custom-element/wiki/Classes#interceptor)**
+  * [Static properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-properties-1)
+  * [Static methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-methods)
+* **[Plugin](https://github.com/nuka9510/simple-custom-element/wiki/Classes#plugin)**
+  * [Static properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-properties-2)
+  * [Static methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#static-methods-1)
+* **[Register](https://github.com/nuka9510/simple-custom-element/wiki/Classes#register)**
+  * [Instance properties](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-properties-1)
+  * [Instance methods](https://github.com/nuka9510/simple-custom-element/wiki/Classes#instance-methods-2)
 
 ---
 
 ## [Plugins](https://github.com/nuka9510/simple-custom-element/wiki/Plugins)
 
-> ### [Interfaces](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#interfaces)
->> #### [plugin](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#plugin)
-> ### [Classes](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#classes)
->> #### [UtilAction](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#utilaction)
->>> ##### [Static Methods](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#static-methods)
-> ### [Actions](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#actions)
->> #### [sub-select](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#sub-select)
->> #### [check-all](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#check-all)
->> #### [number-only](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#number-only)
->> #### [check](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#check)
+* **[Interfaces](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#interfaces)**
+  * [plugin](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#plugin)
+* **[Classes](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#classes)**
+  * [UtilAction](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#utilaction)
+    * [Static Methods](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#static-methods)
+* **[Actions](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#actions)**
+  * [sub-select](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#sub-select)
+  * [check-all](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#check-all)
+  * [number-only](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#number-only)
+  * [check](https://github.com/nuka9510/simple-custom-element/wiki/Plugins#check)
 
 ---
 
@@ -152,7 +151,7 @@ simpleCustomElementPlugin.UtilAction;
    └── index.html
 ```
 
-- `js/component/test-component.mjs`
+* `js/component/test-component.mjs`
 
 ```js
 import { Util } from "@nuka9510/js-util";
@@ -246,7 +245,7 @@ export default class TestComponent extends Component {
 }
 ```
 
-- `js/register/test-register.mjs`
+* `js/register/test-register.mjs`
 
 ```js
 import { Register } from "@nuka9510/simple-custom-element";
@@ -262,7 +261,7 @@ export default class TestResister extends Register {
 }
 ```
 
-- `js/index.mjs`
+* `js/index.mjs`
 
 ```js
 import TestResister from "./register/test-register.mjs";
@@ -270,7 +269,7 @@ import TestResister from "./register/test-register.mjs";
 new TestResister();
 ```
 
-- `view/index.html`
+* `view/index.html`
 
 ```html
 <!DOCTYPE html>
